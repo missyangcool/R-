@@ -1,6 +1,3 @@
-## CSS5240 Data Visualization for Social Science, AY2025/26, Semester I
-## Final-term report
-## Xixi Yang 225030236
 ## 2025 Dec 10
 
 #First part: Heatmap of EFA 
